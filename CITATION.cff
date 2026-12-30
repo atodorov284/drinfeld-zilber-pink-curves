@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: >-
+  If you use this work, please cite it as below.
+type: software
+title: "The Zilber-Pink Conjecture for Curves in Products of Drinfeld Modules"
+abstract: >-
+  We prove the Zilber-Pink conjecture for curves in products of Drinfeld F_q[T]-modules of generic
+  characteristic defined over the algebraic closure of F_q(θ). Every irreducible curve in such a
+  product, over an arbitrary algebraically closed field containing it, has only finitely many
+  maximal atypical subvarieties. For curves in powers of the Carlitz module this contains the
+  conjecture of Brownawell and Masser, who proved it for three factors. The proof shows first that
+  the optimal points of the curve have bounded degree, using the Galois representation at infinity,
+  and then that optimal points of bounded degree are finite. We also show that every subvariety of
+  such a product has only finitely many optimal points outside its anomalous locus.
+authors:
+  - given-names: Aleksandar
+    family-names: Todorov
+    orcid: "https://orcid.org/0009-0004-3669-7521"
+license: Apache-2.0
+repository-code: "https://github.com/atodorov284/drinfeld-zilber-pink-curves"
+url: "https://github.com/atodorov284/drinfeld-zilber-pink-curves"
+keywords:
+  - Zilber-Pink conjecture
+  - unlikely intersections
+  - Drinfeld modules
+  - Carlitz module
+  - optimal points
+  - Galois representations at infinity
+  - bounded height
+  - positive characteristic

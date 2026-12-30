@@ -1,0 +1,55 @@
+{
+  "title": "The Zilber-Pink Conjecture for Curves in Products of Drinfeld Modules",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "description": "<p>We prove the Zilber-Pink conjecture for curves in products of Drinfeld $\\mathbb{F}_q[T]$-modules of generic characteristic defined over the algebraic closure of $\\mathbb{F}_q(\\theta)$. Every irreducible curve in such a product, over an arbitrary algebraically closed field containing it, has only finitely many maximal atypical subvarieties. For curves in powers of the Carlitz module this contains the conjecture of Brownawell and Masser, who proved it for three factors. The proof shows first that the optimal points of the curve have bounded degree, using the Galois representation at infinity, and then that optimal points of bounded degree are finite. We also show that every subvariety of such a product has only finitely many optimal points outside its anomalous locus.</p>",
+  "creators": [
+    {
+      "name": "Todorov, Aleksandar",
+      "orcid": "0009-0004-3669-7521"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "Zilber-Pink conjecture",
+    "unlikely intersections",
+    "Drinfeld modules",
+    "Carlitz module",
+    "optimal points",
+    "Galois representations at infinity",
+    "bounded height",
+    "positive characteristic"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/atodorov284/drinfeld-zilber-pink-curves",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hexagonmath.org/2612.07890",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hexagonmath.org/2612.07175",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://hexagonmath.org/2612.05993",
+      "relation": "references",
+      "resource_type": "publication-preprint",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.1007/s00209-022-03039-y",
+      "relation": "references",
+      "resource_type": "publication-article",
+      "scheme": "doi"
+    }
+  ]
+}
