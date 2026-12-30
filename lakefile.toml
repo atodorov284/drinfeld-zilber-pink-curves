@@ -1,0 +1,39 @@
+name = "DrinfeldZilberPinkCurves"
+defaultTargets = ["DrinfeldZilberPinkCurves"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+warningAsError = true
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti.git"
+rev = "d91980bdc255e6e50506be147ad9bcb88eb9fcc0"
+
+# The formalization of the companion paper on products of dimension at most four, whose
+# definitions and results the proofs use.
+[[require]]
+name = "DrinfeldZilberPinkLowDim"
+git = "https://github.com/atodorov284/drinfeld-zilber-pink-low-dimension.git"
+rev = "77aa0a2e06f4111058375d68917eff17b2e45035"
+
+[[lean_lib]]
+name = "DrinfeldZilberPinkCurves"
+
+# Palomar: the advertised statement (with `sorry`) and the module that proves it.
+[[lean_lib]]
+name = "CurvesChallenge"
+roots = ["CurvesChallenge"]
+leanOptions = { warningAsError = false }
+
+[[lean_lib]]
+name = "CurvesSolution"
+roots = ["CurvesSolution"]

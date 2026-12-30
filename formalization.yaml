@@ -1,0 +1,244 @@
+# Metadata for the Palomar registry (formalization.yaml v0.4).
+# Palomar admits only humans in project.authors and project.responsible_maintainers,
+# the AI systems that wrote the Lean code are credited under automation.methods.
+version: "v0.4"
+
+project:
+  name: "The Zilber-Pink Conjecture for Curves in Products of Drinfeld Modules"
+  description: |-
+    Let q be a prime power, let k = F_q(θ), and let G be a product of Drinfeld F_q[T]-modules of generic characteristic with coefficients in the algebraic closure of k. The formalization covers the paper "The Zilber-Pink Conjecture for Curves in Products of Drinfeld Modules", which proves the Zilber-Pink conjecture for curves in G: every irreducible curve in G, over an arbitrary algebraically closed field containing the algebraic closure of k, has only finitely many maximal atypical subvarieties. For curves in powers of the Carlitz module this contains the conjecture of Brownawell and Masser.
+
+    The principal results are Theorem 1.1, the Zilber-Pink conjecture for curves, and Corollary 1.2, the statement for powers of the Carlitz module, together with Corollaries 4.3 and 4.4: the positivity property Pos(X, s) for every positive-dimensional subvariety X of a normalized product, and the finiteness of the optimal points outside the anomalous locus. The proof shows first that the optimal points of the curve have bounded degree, using the Galois representation at infinity, and then that optimal points of bounded degree are finite.
+
+    The statements carry hypotheses for results that are not available in Lean, in the form in which the proofs use them. Theorem 1.1 assumes Pink's open image theorem and the Tate conjecture for Drinfeld modules, the adelic openness of Pink and Rütsche, the height lower bound of Bosser and Galateau, the counting theorem of Binyamini and Kato in the form derived in the companion paper on products of dimension at most four, the open image theorem at infinity of Zywina and his statement on the centre of the algebra at infinity, and Siu's inequality in the form of Cutkosky on the surfaces used in the proof. Products with several isogeny classes also assume Zywina's statement on Frobenius norms and a consequence of his form of the Tate conjecture at infinity. Corollary 1.2 does not need these two.
+  authors:
+    - "Aleksandar Todorov"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Aleksandar Todorov"
+
+classification:
+  arxiv:
+    - "math.NT"
+  msc2020:
+    - "11G09"   # Drinfeld modules, higher-dimensional motives
+    - "11G50"   # Heights
+    - "11F80"   # Galois representations
+    - "14G17"   # Positive characteristic ground fields in algebraic geometry
+
+sources:
+  - title: "The Zilber-Pink Conjecture for Curves in Products of Drinfeld Modules"
+    authors:
+      - "Aleksandar Todorov"
+    type: "paper"
+    location: "Hexagon preprint hexagon:2612.12180 (2026), https://hexagonmath.org/2612.12180"
+    relationship: "formalizes"
+    note: >-
+      The accompanying preprint, included in this repository as a PDF. Theorem 1.1, Corollary 1.2
+      and Corollaries 4.3 and 4.4 are formalized. Theorem 1.1 and Corollary 1.2 are the statements
+      selected for Comparator.
+  - title: "The Zilber-Pink Conjecture for Drinfeld Modules in Low Dimension"
+    authors:
+      - "Aleksandar Todorov"
+    type: "paper"
+    location: "Hexagon preprint hexagon:2612.07890 (2026), https://hexagonmath.org/2612.07890"
+    relationship: "background"
+    note: >-
+      Earlier work of the author. Its reduction to normalized products, bounded height theorem,
+      Galois orbit bound, rigid count and Mordell-Lang argument are inputs of the proof. Its
+      formalization is a dependency of this project.
+  - title: "Uniform Ax-Schanuel and Weak Zilber-Pink for Drinfeld Modules"
+    authors:
+      - "Aleksandar Todorov"
+    type: "paper"
+    location: "Hexagon preprint hexagon:2612.07175 (2026), https://hexagonmath.org/2612.07175"
+    relationship: "background"
+    note: >-
+      Earlier work of the author. Its special subgroups and analytic Ax-Schanuel theorem are
+      inputs of the proof, through the formalization of the companion paper on products of
+      dimension at most four.
+  - title: "Unlikely intersections for curves in products of Carlitz modules"
+    authors:
+      - "W. Dale Brownawell"
+      - "David Masser"
+    id: "doi:10.1007/s00209-022-03039-y"
+    type: "paper"
+    location: "Math. Z. 302 (2022), Section 1"
+    relationship: "background"
+    note: "The conjecture of Brownawell and Masser, which Corollary 1.2 contains for q = p."
+  - title: "The Mumford-Tate conjecture for Drinfeld-modules"
+    authors:
+      - "Richard Pink"
+    type: "paper"
+    location: "Publ. Res. Inst. Math. Sci. 33 (1997), 393-425, Theorem 0.2"
+    relationship: "background"
+    note: "The open image theorem, assumed as the hypothesis H_Pink."
+  - title: "Image of the group ring of the Galois representation associated to Drinfeld modules"
+    authors:
+      - "Richard Pink"
+      - "Egon Rütsche"
+    type: "paper"
+    location: "J. Number Theory 129 (2009), 866-881, Theorem 1.1"
+    relationship: "background"
+    note: >-
+      The Tate conjecture for Drinfeld modules, proved by Taguchi and by Tamagawa, in the form
+      stated in Theorem 1.1. This is the form assumed as the hypothesis H_Tate.
+  - title: "Adelic openness for Drinfeld modules in generic characteristic"
+    authors:
+      - "Richard Pink"
+      - "Egon Rütsche"
+    type: "paper"
+    location: "J. Number Theory 129 (2009), 882-907, Theorem 0.2"
+    relationship: "background"
+    note: "Openness of the adelic Galois image, assumed at finite level as the hypothesis H_PinkRutsche."
+  - title: "Lower bounds for the canonical height on Drinfeld modules"
+    authors:
+      - "Vincent Bosser"
+      - "Aurélien Galateau"
+    id: "doi:10.1093/imrn/rnx112"
+    type: "paper"
+    location: "Theorem 1.8"
+    relationship: "background"
+    note: "The lower bound for the canonical height, assumed as the hypothesis H_BosserGalateau."
+  - title: "Rational points of rigid-analytic sets: a Pila-Wilkie-type theorem"
+    authors:
+      - "Gal Binyamini"
+      - "Fumiharu Kato"
+    id: "doi:10.2140/ant.2025.19.1581"
+    type: "paper"
+    location: "Theorem 5.1.3, Proposition 3.3.1(b), Lemma 2.12.2"
+    relationship: "background"
+    note: >-
+      The rigid analytic counting theorem, assumed as the hypothesis H_BinyaminiKato in the
+      structural form of Theorem 7.1 of the companion paper on products of dimension at most four,
+      which derives it from these results.
+  - title: "The Sato-Tate law for Drinfeld modules"
+    authors:
+      - "David Zywina"
+    id: "doi:10.1090/tran/6577"
+    type: "paper"
+    location: "Theorems 1.1 and 1.2, Lemmas 2.2 and 2.3, Corollary 4.9 (numbering of arXiv:1110.4098v1)"
+    relationship: "background"
+    note: >-
+      The open image theorem at infinity (H_ZywinaOpen), the statement of Lemma 2.2(ii) on the
+      centre of the algebra at infinity (H_ZywinaStruct), and, for products with several isogeny
+      classes, the Frobenius norms of Lemma 2.3 (H_ZywinaNorm) and the consequence of Corollary 4.9
+      used in Lemma 6.3 of the paper (H_ZywinaTateInfKt).
+  - title: "The semisimplicity conjecture for A-motives"
+    authors:
+      - "Nicolas Stalder"
+    id: "doi:10.1112/S0010437X09004448"
+    type: "paper"
+    location: "Theorems 4.8 and 5.15"
+    relationship: "background"
+    note: >-
+      With Tamagawa's Tate conjecture for restricted modules (RIMS Kôkyûroku 925 (1995), Theorem
+      (2.1)) and Anderson's purity (Duke Math. J. 53 (1986), Proposition 4.1.1), the basis of
+      Zywina's Corollary 4.9, which enters through the hypothesis H_ZywinaTateInfKt.
+  - title: "Teissier's problem on inequalities of nef divisors"
+    authors:
+      - "Steven Dale Cutkosky"
+    id: "doi:10.1142/S0219498815400022"
+    type: "paper"
+    location: "Proposition 5.4"
+    relationship: "background"
+    note: >-
+      Siu's inequality over an arbitrary field, with the volume a limit by Lazarsfeld and
+      Mustață, Ann. Sci. ENS 42 (2009), Theorem A. Assumed for the surfaces C' x C' and functions
+      of v' - v as the hypothesis H_Siu2, and for graph models as SiuHyp.H_Siu in Corollary 4.4.
+
+related_formalizations:
+  - id: "doi:10.5281/zenodo.25637589"
+    relationship: "builds-on"
+    note: >-
+      Formalization of the companion paper The Zilber-Pink Conjecture for Drinfeld Modules in Low
+      Dimension (https://github.com/atodorov284/drinfeld-zilber-pink-low-dimension), a pinned Git
+      dependency of this project, pinned at commit 77aa0a2e06f4111058375d68917eff17b2e45035 (after
+      release v0.2.0, with the same Lean development). The proofs use its definitions and results
+      throughout.
+  - id: "doi:10.5281/zenodo.25611998"
+    relationship: "builds-on"
+    note: >-
+      Formalization of the companion paper Uniform Ax-Schanuel and Weak Zilber-Pink for Drinfeld
+      Modules (https://github.com/atodorov284/drinfeld-weak-zilber-pink). Its definitions and
+      results reach this project through the formalization of the low-dimension paper, which
+      contains the part used.
+  - id: "doi:10.5281/zenodo.25572795"
+    relationship: "builds-on"
+    note: >-
+      Formalization of the companion paper A Unified Schanuel Inequality for Drinfeld Modules
+      (https://github.com/atodorov284/unified-drinfeld-schanuel). Its definitions (Drinfeld modules,
+      H_Pink, H_Tate, the class CinfField) and results reach this project through the formalization
+      of the low-dimension paper, which contains the part used.
+
+status:
+  scope: >-
+    Theorem 1.1, Corollary 1.2 and Corollaries 4.3 and 4.4 of the preprint are formalized,
+    together with the results of Sections 3 to 9 on which they depend. The development depends on
+    the formalization of the companion paper on products of dimension at most four
+    (https://github.com/atodorov284/drinfeld-zilber-pink-low-dimension), pinned at a fixed commit.
+    The Comparator configuration selects Theorem 1.1 and Corollary 1.2, together with the 40
+    auxiliary lemmas that the definitions in their statements use, which CurvesChallenge.lean
+    states with sorry. Theorem 1.1 carries the hypotheses H_Pink, H_Tate, H_PinkRutsche,
+    H_BosserGalateau, H_BinyaminiKato, H_ZywinaOpen, H_ZywinaStruct and H_Siu2, and CrossHyp G,
+    which is trivial for one isogeny class and asks for H_ZywinaNorm and H_ZywinaTateInfKt
+    otherwise. Corollary 1.2 carries the same hypotheses without CrossHyp.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+    - "Classical.choice"
+    - "Quot.sound"
+  main_results:
+    - declaration: "ZilberPinkCurves.main"
+      file: "DrinfeldZilberPinkCurves/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+    - declaration: "ZilberPinkCurves.cor_bm"
+      file: "DrinfeldZilberPinkCurves/Main.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+
+automation:
+  methods:
+    - method: "agent"
+      models:
+        - "Claude Opus 5.5 (Anthropic)"
+      framework: "Claude Code"
+      prompting_notes: >-
+        Proof development, statement review, integration and assembly, under human direction.
+  notes: >-
+    The Lean code was written with Claude (Anthropic), mainly Claude Opus 5.5, under the direction
+    of A. Todorov, and is checked by the Lean kernel. The mathematics was developed by Todorov with
+    the assistance of ChatGPT (Astra 6.2 and 6.3, Sol 6.2 and 6.3) and Claude Opus 5.5, and checked
+    through independent reviews with Claude Opus 5.5. Todorov
+    directed and checked the work and takes full responsibility for its content.
+
+fidelity:
+  divergences: >-
+    The algebraic closure of k is any algebraically closed algebraic extension Kb of k, and the
+    fields Ω range over the algebraically closed Kb-algebras in one universe. In Corollary 1.2
+    the field Ω is likewise a Kb-algebra, which is no restriction, since every algebraically
+    closed field containing k contains a copy of Kb and the linear forms are defined over k.
+    Varieties are sets of points cut out by ideals of polynomials, and special subvarieties are
+    those of the formalizations of the companion papers. The field C_∞ in H_BinyaminiKato is
+    replaced by every field with the properties of C_∞ listed in the class CinfField. The
+    dimension of a special subvariety t + H_R is the dimension R.dim of its Lie algebra, which
+    equals its dimension as a variety by varDim_specialSet in the formalization of the companion
+    papers. The external
+    hypotheses are stated in the form in which the proofs use them: H_ZywinaStruct is the
+    statement on the centre in Zywina's Lemma 2.2(ii), H_Siu2 is Siu's inequality for the
+    surfaces C' x C' and functions of v' - v, and H_ZywinaTateInfKt is the consequence of Zywina's
+    Corollary 4.9 stated in the proof of Lemma 6.3 of the paper.
+
+review:
+  status: "agent-reviewed"
+  notes: >-
+    The theorem statements were frozen before their proofs and audited against the manuscript by
+    independent AI agent sessions. Each external hypothesis was checked against its source by AI
+    agent sessions, which also confirmed that each is applied within the hypotheses of its source.
+    The library was checked with lake build in the Lean module system, an axiom audit printing
+    only propext, Classical.choice and Quot.sound for all formalized results, and the local
+    Challenge/Solution comparison. No human review independent of the author has been performed.

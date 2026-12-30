@@ -11,7 +11,8 @@ abstract: >-
   conjecture of Brownawell and Masser, who proved it for three factors. The proof shows first that
   the optimal points of the curve have bounded degree, using the Galois representation at infinity,
   and then that optimal points of bounded degree are finite. We also show that every subvariety of
-  such a product has only finitely many optimal points outside its anomalous locus.
+  such a product has only finitely many optimal points outside its anomalous locus. The results of
+  this paper are formally verified in the Lean 4 proof assistant.
 authors:
   - given-names: Aleksandar
     family-names: Todorov
@@ -28,3 +29,4 @@ keywords:
   - Galois representations at infinity
   - bounded height
   - positive characteristic
+  - Lean 4
